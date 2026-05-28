@@ -6,6 +6,11 @@ vi.mock('../db/index', () => ({
   db: {},
 }))
 
+// Mock deepseek service to avoid OpenAI client instantiation
+vi.mock('../services/deepseek', () => ({
+  streamChat: vi.fn(),
+}))
+
 import app from '../index'
 import { testConnection } from '../db/index'
 
