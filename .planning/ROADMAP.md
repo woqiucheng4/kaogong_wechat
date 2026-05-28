@@ -35,11 +35,11 @@ Decimal phases appear between their surrounding integers in numeric order.
   3. 用户协议、隐私政策、免责声明文档就绪
   4. Taro 4 + Hono + PostgreSQL 技术栈跑通 hello world（小程序能调通后端 API）
   5. DeepSeek API 流式调用在小程序端验证可行（enableChunked + SSE 解析）
-**Plans**: TBD
+**Plans**: 2 plans
 
 Plans:
-- [ ] 00-01: TBD
-- [ ] 00-02: TBD
+- [ ] 00-01-PLAN.md — 合规资质申请 + 法律文本准备（企业注册、算法备案、用户协议/隐私政策/免责声明）
+- [ ] 00-02-PLAN.md — 技术栈验证（Taro 4 + Hono + PostgreSQL + DeepSeek 流式调用完整链路）
 
 ### Phase 1: Data Layer Foundation
 **Goal**: 国考岗位数据可解析入库，专业目录结构化可用
@@ -179,7 +179,7 @@ Phases execute in numeric order: 0 → 1 → 2 → 3 → 4 → 5 → 6 → 7 →
 
 | Phase | Plans Complete | Status | Completed |
 |-------|----------------|--------|-----------|
-| 0. Prerequisites | 0/2 | Not started | - |
+| 0. Prerequisites | 0/2 | Planning complete | - |
 | 1. Data Layer Foundation | 0/3 | Not started | - |
 | 2. Position Filtering | 0/3 | Not started | - |
 | 3. Data Analytics | 0/2 | Not started | - |
