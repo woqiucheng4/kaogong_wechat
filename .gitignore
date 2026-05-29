@@ -1,0 +1,48 @@
+# Dependencies
+node_modules/
+.pnp/
+.pnp.js
+
+# Build output
+dist/
+build/
+.next/
+.taro/
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*
+pnpm-debug.log*
+
+# TypeScript
+*.tsbuildinfo
+
+# SWC cache
+.swc/
+
+# Lock files (optional, uncomment if you prefer not to track)
+# pnpm-lock.yaml
+# package-lock.json
+# yarn.lock
+
+# GSD worktrees
+.claude/worktrees/
+
+# Spec workflow
+.spec-workflow/

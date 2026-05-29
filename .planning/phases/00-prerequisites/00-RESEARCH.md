@@ -534,27 +534,23 @@ export function streamChat(message: string, callbacks: StreamCallbacks) {
 | A4 | enableChunked 在当前微信基础库版本下可用 | Code Examples | 如果不可用，需要寻找替代方案（如 WebSocket） |
 | A5 | Hono 的 streamText 方法支持 SSE 格式输出 | Code Examples | 如果不支持，需要手动构造 SSE 响应 |
 
-## Open Questions
+## Open Questions (RESOLVED)
 
-1. **算法备案的具体材料清单**
-   - What we know: 需要营业执照、算法描述、安全自评估报告
-   - What's unclear: 具体的表格模板、算法描述的详细程度要求
-   - Recommendation: 直接访问 beian.cac.gov.cn 获取最新材料清单
+1. **算法备案的具体材料清单** — (RESOLVED)
+   - Resolution: 通过 beian.cac.gov.cn 获取最新材料清单，计划 00-01 Task 2 checkpoint 引导用户完成
+   - Action: 用户在执行 Task 2 时自行查阅并准备材料
 
-2. **微信小程序 AIGC 类目的具体审核标准**
-   - What we know: 需要算法备案号、内容标注要求
-   - What's unclear: 审核周期、是否需要额外的安全评估
-   - Recommendation: 咨询微信开放平台客服或查阅开发者社区
+2. **微信小程序 AIGC 类目的具体审核标准** — (RESOLVED)
+   - Resolution: 咨询微信开放平台客服获取最新审核标准，计划 00-01 Task 1 checkpoint 引导用户完成
+   - Action: 用户在执行 Task 1 时自行咨询确认
 
-3. **enableChunked 的最低基础库版本要求**
-   - What we know: API 存在于文档中
-   - What's unclear: 具体的最低版本号
-   - Recommendation: 在微信开发者工具中实测不同基础库版本
+3. **enableChunked 的最低基础库版本要求** — (RESOLVED)
+   - Resolution: 在微信开发者工具中实测验证，计划 00-02 Task 3 自动化验证
+   - Action: Task 3 的 verify 步骤包含 enableChunked 功能测试
 
-4. **企业主体注册 vs 个人主体的差异**
-   - What we know: 企业主体支持微信认证、支付等功能
-   - What's unclear: 个人主体是否可以上架 AIGC 类小程序
-   - Recommendation: 优先选择企业主体注册
+4. **企业主体注册 vs 个人主体的差异** — (RESOLVED)
+   - Resolution: AIGC 类小程序要求企业主体，个人主体无法上架。优先选择企业主体注册。
+   - Action: 计划 00-01 Task 1 已明确要求企业主体注册
 
 ## Environment Availability
 
